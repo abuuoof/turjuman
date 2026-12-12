@@ -16,13 +16,13 @@
     <polygon points="60,138 56,168 94,138" fill="#fff"/>
     <text x="100" y="112" font-family="Segoe UI, Tahoma, Arial" font-size="82" font-weight="700" fill="#4e5ce4" text-anchor="middle">ت</text>
   </g>
-  <text x="880" y="140" font-family="Segoe UI, Tahoma, Arial" font-size="84" font-weight="700" fill="#ffffff" text-anchor="end" direction="rtl">ترجمان</text>
-  <text x="880" y="200" font-family="Segoe UI, Tahoma, Arial" font-size="30" fill="#aab0c4" text-anchor="end" direction="rtl">مترجم الشاشة الفوري، بدون إنترنت</text>
+  <text x="880" y="140" font-family="Segoe UI, Tahoma, Arial" font-size="84" font-weight="700" fill="#ffffff" text-anchor="end">ترجمان</text>
+  <text x="880" y="200" font-family="Segoe UI, Tahoma, Arial" font-size="30" fill="#aab0c4" text-anchor="end">مترجم الشاشة الفوري، بدون إنترنت</text>
   <text x="880" y="250" font-family="Segoe UI, Arial" font-size="24" fill="#7fa8ff" text-anchor="end">Turjuman · Live screen translator · English → العربية</text>
   <g font-family="Segoe UI, Arial" font-size="22" fill="#d9dbe3">
     <rect x="60" y="92" width="300" height="52" rx="12" fill="#2a2c36"/>
     <text x="80" y="126">Are you sure about that?</text>
     <rect x="60" y="164" width="300" height="52" rx="12" fill="#2e4fa0"/>
-    <text x="340" y="198" text-anchor="end" direction="rtl" fill="#fff">هل أنت متأكد من ذلك؟</text>
+    <text x="340" y="198" text-anchor="end" fill="#fff">هل أنت متأكد من ذلك؟</text>
   </g>
 </svg>

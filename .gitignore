@@ -1,0 +1,10 @@
+release/
+nllb/
+tesseract/
+data/
+__pycache__/
+*.pyc
+build/*.log
+build/*.txt
+build/_*
+build/diag*

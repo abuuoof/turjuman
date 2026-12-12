@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14151b"/>
+      <stop offset="1" stop-color="#1f2140"/>
+    </linearGradient>
+    <linearGradient id="ic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d7be0"/>
+      <stop offset="1" stop-color="#6a4ce6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <g transform="translate(930,60)">
+    <rect width="200" height="200" rx="44" fill="url(#ic)"/>
+    <rect x="40" y="40" width="120" height="100" rx="26" fill="#fff"/>
+    <polygon points="60,138 56,168 94,138" fill="#fff"/>
+    <text x="100" y="112" font-family="Segoe UI, Tahoma, Arial" font-size="82" font-weight="700" fill="#4e5ce4" text-anchor="middle">ت</text>
+  </g>
+  <text x="880" y="140" font-family="Segoe UI, Tahoma, Arial" font-size="84" font-weight="700" fill="#ffffff" text-anchor="end" direction="rtl">ترجمان</text>
+  <text x="880" y="200" font-family="Segoe UI, Tahoma, Arial" font-size="30" fill="#aab0c4" text-anchor="end" direction="rtl">مترجم الشاشة الفوري، بدون إنترنت</text>
+  <text x="880" y="250" font-family="Segoe UI, Arial" font-size="24" fill="#7fa8ff" text-anchor="end">Turjuman · Live screen translator · English → العربية</text>
+  <g font-family="Segoe UI, Arial" font-size="22" fill="#d9dbe3">
+    <rect x="60" y="92" width="300" height="52" rx="12" fill="#2a2c36"/>
+    <text x="80" y="126">Are you sure about that?</text>
+    <rect x="60" y="164" width="300" height="52" rx="12" fill="#2e4fa0"/>
+    <text x="340" y="198" text-anchor="end" direction="rtl" fill="#fff">هل أنت متأكد من ذلك؟</text>
+  </g>
+</svg>

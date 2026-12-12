@@ -23,11 +23,14 @@ except Exception:
 
 APP_NAME = "ترجمان"
 APP_ID = "Turjuman"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
+RELEASES_API = "https://api.github.com/repos/abuuoof/turjuman/releases/latest"
 REPO_URL = "https://github.com/abuuoof/turjuman"
 
 LANG = "ar"                     # interface language: "ar" | "en"
 EN = {'ترجمان': 'Turjuman', ' - خطأ': ' - Error', 'تأشير بالماوس': 'Mouse hover', 'أفلام وحوار': 'Movies & dialogue', 'الشاشة كلها': 'Whole screen', '▶  تشغيل': '▶  Start', '⬚  المنطقة': '⬚  Region', '⚙  الإعدادات': '⚙  Settings', '…  يجهّز': '…  Loading', '⏸  إيقاف': '⏸  Stop', 'إخفاء / إظهار الترجمة     Ctrl+Shift+H': 'Hide / show translation     Ctrl+Shift+H', 'خلفية داكنة': 'Dark background', 'شفافة مع إطار للحروف': 'Transparent, outlined letters', 'شفافة بدون إطار': 'Transparent, no outline', 'لون الخلفية الداكنة...': 'Background colour...', 'شكل الترجمة': 'Translation style', 'أبيض': 'White', 'أصفر': 'Yellow', 'أخضر فاتح': 'Light green', 'سماوي': 'Cyan', 'وردي': 'Pink', 'لون آخر...': 'Other colour...', 'لون الخط': 'Text colour', 'تكبير الخط  A+': 'Bigger text  A+', 'تصغير الخط  A-': 'Smaller text  A-', 'حجم الخط': 'Text size', 'جنب النص': 'Beside the text', 'تحت النص': 'Below the text', 'مكان الترجمة (وضع الشاشة كلها)': 'Translation position (whole screen)', 'تحديد منطقة للوضع الحالي...     Ctrl+Shift+R': 'Select region for this mode...     Ctrl+Shift+R', 'وضع الشاشة كلها: كامل الشاشة': 'Whole screen mode: full screen', 'وضع الأفلام: الشريط الافتراضي أسفل الشاشة': 'Movies mode: default bottom band', 'المناطق': 'Regions', 'دقيقة (أخطاء أقل)': 'Strict (fewer mistakes)', 'عادية': 'Normal', 'متساهلة (تلقط نص أكثر)': 'Loose (catches more text)', 'حساسية القراءة': 'Reading sensitivity', 'دقيق: NLLB (ترجمة أطبع)': 'Accurate: NLLB', 'سريع: Argos (أخف)': 'Fast: Argos', 'محرّك الترجمة': 'Translation engine', 'تعديل قاموس المصطلحات': 'Edit the glossary', 'تحديث القاموس بعد التعديل': 'Reload the glossary', 'طريقة الاستخدام': 'How to use', 'حول ترجمان': 'About Turjuman', 'خروج': 'Exit', 'اسحب فوق مكان الترجمة أو صندوق الحوار': 'Drag over the subtitles or dialogue box', 'اسحب فوق المنطقة اللي تبي تترجمها (مثل نافذة اللعبة)': 'Drag over the area to translate (e.g. the game window)', '  —  Esc للإلغاء': '  —  Esc to cancel', 'مرحبًا بك في ترجمان': 'Welcome to Turjuman', 'يترجم أي نص إنجليزي على شاشتك إلى العربي، مباشرة وبدون إنترنت.': 'Translates any English text on your screen into Arabic, live and offline.', 'وقّف الماوس على أي جملة، تطلع ترجمتها جنبها.': 'Rest the mouse on any sentence to see its translation beside it.', 'يترجم الكلام اللي يطلع أسفل الشاشة تلقائيًا، للأفلام والقصص.': 'Automatically translates the subtitles at the bottom of the screen, for movies and stories.', 'يترجم كل النصوص الظاهرة على الشاشة، كل نص في مكانه.': 'Translates every text on the screen, each in its place.', 'اختصارات: Ctrl+Shift+T تشغيل/إيقاف   •   Ctrl+Shift+M تبديل الوضع   •   Ctrl+Shift+H إخفاء   •   Ctrl+Shift+R تحديد منطقة': 'Shortcuts: Ctrl+Shift+T start/stop   •   Ctrl+Shift+M switch mode   •   Ctrl+Shift+H hide   •   Ctrl+Shift+R select region', 'الشريط أعلى الشاشة: اسحبه من النقاط، وكلك يمين عليه للإعدادات.': 'The bar at the top of the screen: drag it by the dots, right-click it for settings.', 'ابدأ': 'Start', 'ترجمان  ': 'Turjuman  ', 'مترجم شاشة مجاني، يشتغل على جهازك بالكامل. ما يرسل أي صورة أو نص لأي مكان.': 'A free screen translator that runs entirely on your PC. It never sends any image or text anywhere.', 'حاليًا: إنجليزي ← عربي. لغات ثانية جاية قريب.': 'Now: English → Arabic. More languages are coming soon.', 'الترجمة: نموذج NLLB-200 من Meta (رخصة CC-BY-NC 4.0، للاستخدام غير التجاري).': "Translation: Meta's NLLB-200 model (CC-BY-NC 4.0, non-commercial use).", 'قراءة النص: Tesseract OCR (رخصة Apache 2.0).': 'Text reading: Tesseract OCR (Apache 2.0).', 'صفحة البرنامج على GitHub': 'Turjuman on GitHub', 'إغلاق': 'Close', 'يجهّز المترجم...': 'Loading...', 'جاهز': 'Ready', 'ث': 's', 'اللغة / Language': 'Language / اللغة', 'نماذج الترجمة...': 'Translation models...', 'نماذج الترجمة': 'Translation models', 'النموذج القياسي (600M)': 'Standard model (600M)', 'نموذج أقوى (1.3B)': 'Stronger model (1.3B)', 'النموذج الأقوى (3.3B)': 'Strongest model (3.3B)', 'مضمّن مع البرنامج. سريع ودقيق، يناسب أغلب الأجهزة.': 'Included. Fast and accurate, fits most PCs.', 'ترجمة أدق وأطبع. يحتاج 4 GB ذاكرة أو أكثر، وأبطأ شوي.': 'More accurate, more natural. Needs 4 GB RAM or more, a bit slower.', 'أعلى دقة. يحتاج 8 GB ذاكرة أو أكثر، وأبطأ بوضوح.': 'Highest accuracy. Needs 8 GB RAM or more, noticeably slower.', 'مفعّل': 'Active', 'تفعيل': 'Use', 'تحميل': 'Download', 'إلغاء': 'Cancel', 'صفحة النموذج': 'Model page', 'الحجم': 'Size', 'مضمّن': 'included', 'ذاكرة جهازك': "Your PC's memory", 'تنبيه: ذاكرة جهازك أقل من المطلوب لهذا النموذج.': 'Warning: your PC has less memory than this model needs.', 'التحميل من الموقع الأصلي (Hugging Face) مرة وحدة، وبعدها يشتغل بدون إنترنت.': 'Downloaded once from the original source (Hugging Face), then it works offline.', 'يحمّل': 'Downloading', 'فشل التحميل. تأكد من الإنترنت وجرّب مرة ثانية.': 'Download failed. Check your internet and try again.', 'ترجمان شغّال من قبل. شوف شريطه أعلى الشاشة.': 'Turjuman is already running. Look for its bar at the top of the screen.'}
+
+EN.update({'التحقق من التحديثات': 'Check for updates', 'فحص التحديثات تلقائيًا': 'Check for updates automatically', 'يتوفر تحديث جديد': 'A new update is available', 'الإصدار': 'Version', 'نسختك الحالية': 'your version', 'وش الجديد:': "What's new:", 'حدّث الحين': 'Update now', 'لاحقًا': 'Later', 'صفحة الإصدار': 'Release page', 'عندك آخر نسخة من ترجمان.': 'You have the latest version of Turjuman.', 'ما قدرت أتحقق من التحديثات. تأكد من الإنترنت.': "Couldn't check for updates. Check your internet.", 'يحمّل التحديث': 'Downloading the update', 'فشل تحميل التحديث.': 'The update download failed.', 'يثبّت التحديث، وترجمان بيفتح من جديد لحاله...': 'Installing the update; Turjuman will reopen by itself...'})
 
 
 def t(s):
@@ -161,6 +164,8 @@ DEFAULTS = {
     "welcome_shown": False,
     "lang": "ar",                # interface language
     "model": "base",             # "base" (bundled 600M) | "nllb13" | "nllb33" (downloaded)
+    "auto_update": True,         # check GitHub for a newer version once a day
+    "last_update_check": 0,
 }
 
 
@@ -1156,6 +1161,10 @@ class Handle:
         m.add_command(label=t("تعديل قاموس المصطلحات"), command=a.edit_glossary)
         m.add_command(label=t("تحديث القاموس بعد التعديل"), command=a.reload_glossary)
         m.add_separator()
+        m.add_command(label=t("التحقق من التحديثات"), command=lambda: a.check_updates(manual=True))
+        self.auto_upd_var = tk.BooleanVar(value=bool(a.cfg.get("auto_update", True)))
+        m.add_checkbutton(label=t("فحص التحديثات تلقائيًا"), variable=self.auto_upd_var,
+                          command=lambda: a.set_cfg("auto_update", bool(self.auto_upd_var.get())))
         m.add_command(label=t("طريقة الاستخدام"), command=a.show_welcome)
         m.add_command(label=t("حول ترجمان"), command=a.show_about)
         m.add_separator()
@@ -1201,6 +1210,9 @@ class App:
         self.handle = None if test else Handle(self)
         if not test and not self.cfg.get("welcome_shown"):
             self.root.after(600, self.show_welcome)
+        if not test and self.cfg.get("auto_update", True) and \
+                time.time() - float(self.cfg.get("last_update_check") or 0) > 24 * 3600:
+            self.root.after(8000, self.check_updates)
         self.root.after(40, self._pump)
         if not test:
             self.root.after(100, self._hotkeys)
@@ -1533,6 +1545,135 @@ class App:
             self.root.after(400, poll)
         threading.Thread(target=work, daemon=True).start()
         self.root.after(400, poll)
+
+    # ---------- updates (GitHub Releases)
+    @staticmethod
+    def _curl():
+        c = os.path.join(os.environ.get("SystemRoot", r"C:\Windows"), "System32", "curl.exe")
+        return c if os.path.isfile(c) else None
+
+    @staticmethod
+    def _ver(v):
+        try:
+            return tuple(int(x) for x in re.findall(r"\d+", v)[:3])
+        except Exception:
+            return (0,)
+
+    def check_updates(self, manual=False):
+        """Asks GitHub for the latest release. Nothing about the user is sent."""
+        def work():
+            info, err = None, None
+            try:
+                curl = self._curl()
+                if curl:
+                    r = subprocess.run([curl, "-s", "-L", "--fail", "-m", "20", "-A", "Turjuman/" + VERSION,
+                                        "-H", "Accept: application/vnd.github+json", RELEASES_API],
+                                       capture_output=True, timeout=30, creationflags=0x08000000)
+                    data = json.loads(r.stdout.decode("utf-8")) if r.returncode == 0 else None
+                else:
+                    import urllib.request
+                    with urllib.request.urlopen(urllib.request.Request(
+                            RELEASES_API, headers={"User-Agent": "Turjuman/" + VERSION}), timeout=20) as r:
+                        data = json.loads(r.read().decode("utf-8"))
+                if not data:
+                    raise RuntimeError("no data")
+                exe = next((x for x in data.get("assets", []) if x.get("name", "").lower().endswith(".exe")), None)
+                info = {"tag": data.get("tag_name", ""), "body": data.get("body") or "",
+                        "page": data.get("html_url") or REPO_URL + "/releases/latest",
+                        "url": exe and exe.get("browser_download_url"), "size": exe and exe.get("size") or 0,
+                        "name": exe and exe.get("name") or "Turjuman-Setup.exe"}
+            except Exception as e:
+                err = str(e)
+            self.root.after(0, lambda: done(info, err))
+
+        def done(info, err):
+            self.set_cfg("last_update_check", time.time())
+            from tkinter import messagebox
+            if info and self._ver(info["tag"]) > self._ver(VERSION):
+                self.show_update(info)
+            elif manual and info:
+                messagebox.showinfo(t(APP_NAME), t("عندك آخر نسخة من ترجمان.") + "\n\n" + VERSION)
+            elif manual:
+                messagebox.showwarning(t(APP_NAME), t("ما قدرت أتحقق من التحديثات. تأكد من الإنترنت."))
+        threading.Thread(target=work, daemon=True).start()
+
+    def show_update(self, info):
+        d = self._dialog(t("يتوفر تحديث جديد"), 560, 460)
+        self._rtl_label(d, t("يتوفر تحديث جديد"), 18, "#7fa8ff", True, (16, 2))
+        self._rtl_label(d, "%s %s   •   %s %s" % (t("الإصدار"), info["tag"].lstrip("v"), t("نسختك الحالية"), VERSION),
+                        10, "#9fa3b0")
+        self._rtl_label(d, t("وش الجديد:"), 11, "#ececf0", True, (10, 2))
+        notes = re.sub(r"<[^>]+>", "", info["body"])
+        notes = re.sub(r"[*#>`]", "", notes)
+        notes = "\n".join(l.strip() for l in notes.splitlines() if l.strip() and not l.strip().startswith("---"))
+        box = tk.Text(d, height=9, bg="#1f2027", fg="#d9dbe3", relief="flat", wrap="word",
+                      font=("Segoe UI", 10), padx=10, pady=8)
+        box.insert("1.0", notes[:2000])
+        box.tag_configure("dir", justify="right" if LANG != "en" else "left")
+        box.tag_add("dir", "1.0", "end")
+        box.config(state="disabled")
+        box.pack(fill="x", padx=24)
+        status = tk.Label(d, text="", font=("Segoe UI", 10), fg="#f5c518", bg=d["bg"])
+        status.pack(pady=(8, 0))
+        row = tk.Frame(d, bg=d["bg"]); row.pack(pady=12)
+        side = "right" if LANG != "en" else "left"
+        st = {"cancel": False, "busy": False}
+
+        def update_now():
+            if st["busy"] or not info["url"]:
+                import webbrowser
+                webbrowser.open(info["page"]); return
+            st["busy"] = True
+            dst = os.path.join(os.environ.get("TEMP") or DATA, info["name"])
+            state = {"done": False, "ok": False}
+
+            def dl():
+                try:
+                    curl = self._curl()
+                    if curl:
+                        p = subprocess.Popen([curl, "-L", "--fail", "-s", "--retry", "3", "-A", "Turjuman/" + VERSION,
+                                              "-o", dst, info["url"]], creationflags=0x08000000)
+                        while p.poll() is None:
+                            if st["cancel"]:
+                                p.kill(); break
+                            time.sleep(0.3)
+                        state["ok"] = p.returncode == 0 and not st["cancel"]
+                    else:
+                        import urllib.request
+                        urllib.request.urlretrieve(info["url"], dst)
+                        state["ok"] = True
+                except Exception:
+                    state["ok"] = False
+                state["done"] = True
+
+            def poll():
+                if not d.winfo_exists():
+                    st["cancel"] = True; return
+                if not state["done"]:
+                    try:
+                        got = os.path.getsize(dst)
+                    except OSError:
+                        got = 0
+                    pct = (" %d%%" % (100 * got / info["size"])) if info["size"] else ""
+                    status.config(text="%s%s  (%.0f MB)" % (t("يحمّل التحديث"), pct, got / 1e6))
+                    self.root.after(400, poll); return
+                if not state["ok"] or (info["size"] and os.path.getsize(dst) != info["size"]):
+                    status.config(text=t("فشل تحميل التحديث."), fg="#ff6b6b")
+                    st["busy"] = False; return
+                status.config(text=t("يثبّت التحديث، وترجمان بيفتح من جديد لحاله..."), fg="#7dff9a")
+                # the installer keeps the install folder, tasks and settings, then reopens Turjuman
+                subprocess.Popen([dst, "/SILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/CLOSEAPPLICATIONS"],
+                                 close_fds=True)
+                self.root.after(1500, self.quit)
+            threading.Thread(target=dl, daemon=True).start()
+            poll()
+
+        def open_page():
+            import webbrowser
+            webbrowser.open(info["page"])
+        self._button(row, t("حدّث الحين"), update_now).pack(side=side, padx=6)
+        self._button(row, t("صفحة الإصدار"), open_page, "#2e3038").pack(side=side, padx=6)
+        self._button(row, t("لاحقًا"), d.destroy, "#2e3038").pack(side=side, padx=6)
 
     def show_about(self):
         d = self._dialog(t("حول ترجمان"), 520, 360)

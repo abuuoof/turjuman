@@ -63,7 +63,7 @@ Extra models are downloaded once from [Hugging Face](https://huggingface.co/Open
 - [x] Downloadable stronger models
 - [ ] More source languages: Japanese, Korean, Chinese, French, Spanish...
 - [ ] More target languages
-- [ ] In-app updates
+- [x] In-app updates
 
 ## 🔒 Privacy
 

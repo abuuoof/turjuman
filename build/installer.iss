@@ -45,3 +45,5 @@ Name: "{autodesktop}\ترجمان - Turjuman"; Filename: "{app}\Turjuman.exe"; T
 
 [Run]
 Filename: "{app}\Turjuman.exe"; Description: "{cm:LaunchProgram,Turjuman}"; Flags: nowait postinstall skipifsilent
+; after an in-app update (silent install) Turjuman reopens by itself
+Filename: "{app}\Turjuman.exe"; Flags: nowait runasoriginaluser; Check: WizardSilent

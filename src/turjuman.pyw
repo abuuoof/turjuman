@@ -1584,7 +1584,7 @@ class App:
                         "name": exe and exe.get("name") or "Turjuman-Setup.exe"}
             except Exception as e:
                 err = str(e)
-            self.root.after(0, lambda: done(info, err))
+            res["v"] = (info, err)          # handed to the UI thread by wait() below
 
         def done(info, err):
             self.set_cfg("last_update_check", time.time())
@@ -1595,7 +1595,15 @@ class App:
                 messagebox.showinfo(t(APP_NAME), t("عندك آخر نسخة من ترجمان.") + "\n\n" + VERSION)
             elif manual:
                 messagebox.showwarning(t(APP_NAME), t("ما قدرت أتحقق من التحديثات. تأكد من الإنترنت."))
+        res = {}
+
+        def wait():
+            if "v" in res:
+                done(*res["v"])
+            else:
+                self.root.after(300, wait)
         threading.Thread(target=work, daemon=True).start()
+        self.root.after(300, wait)
 
     def show_update(self, info):
         d = self._dialog(t("يتوفر تحديث جديد"), 560, 460)

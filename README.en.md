@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Turjuman" width="100%"></p>
 
 <p align="center">
-<a href="../../releases/latest"><b>⬇️ Download Turjuman for Windows</b></a> &nbsp;•&nbsp; <a href="README.md">العربية</a>
+<a href="https://github.com/abuuoof/turjuman/releases/latest"><b>⬇️ Download Turjuman for Windows</b></a> &nbsp;•&nbsp; <a href="README.md">العربية</a>
 </p>
 
 # Turjuman — live screen translator for Arabic speakers
@@ -29,7 +29,7 @@ Everything runs **on your PC**. No internet needed, and no image or text ever le
 
 ## ⬇️ Download & install
 
-1. Download `Turjuman-Setup.exe` from the [Releases page](../../releases/latest). It is about 700 MB because the whole translation model is included.
+1. Download `Turjuman-Setup.exe` from the [Releases page](https://github.com/abuuoof/turjuman/releases/latest). It is about 700 MB because the whole translation model is included.
 2. Run it and follow the steps. No admin rights needed.
 3. Open **Turjuman** from the desktop. A small bar appears at the top of the screen.
 
@@ -76,4 +76,4 @@ The only internet connection happens when you choose to download a stronger mode
 - **NLLB-200 model:** by Meta AI, licensed CC-BY-NC 4.0 (non-commercial).
 - All components are listed in [NOTICE.md](NOTICE.md).
 
-Ideas or problems? Open an [issue](../../issues).
+Ideas or problems? Open an [issue](https://github.com/abuuoof/turjuman/issues).

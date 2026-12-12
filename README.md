@@ -3,7 +3,7 @@
 <p align="center"><img src="assets/banner.svg" alt="ترجمان" width="100%"></p>
 
 <p align="center">
-<a href="../../releases/latest"><b>⬇️ تحميل ترجمان لويندوز</b></a> &nbsp;•&nbsp; <a href="README.en.md">English</a>
+<a href="https://github.com/abuuoof/turjuman/releases/latest"><b>⬇️ تحميل ترجمان لويندوز</b></a> &nbsp;•&nbsp; <a href="README.en.md">English</a>
 </p>
 
 # ترجمان: مترجم الشاشة الفوري للعرب
@@ -31,7 +31,7 @@
 
 ## ⬇️ التحميل والتثبيت
 
-1. حمّل `Turjuman-Setup.exe` من [صفحة الإصدارات](../../releases/latest). حجمه حوالي 700 ميجا لأنه فيه نموذج الترجمة كامل.
+1. حمّل `Turjuman-Setup.exe` من [صفحة الإصدارات](https://github.com/abuuoof/turjuman/releases/latest). حجمه حوالي 700 ميجا لأنه فيه نموذج الترجمة كامل.
 2. شغّله واتبع الخطوات. ما يحتاج صلاحية مدير.
 3. افتح **ترجمان** من سطح المكتب. يطلع شريط صغير أعلى الشاشة.
 
@@ -78,6 +78,6 @@
 - **نموذج الترجمة NLLB-200:** من Meta AI، برخصة CC-BY-NC 4.0 (غير تجاري).
 - تفاصيل كل المكونات في [NOTICE.md](NOTICE.md).
 
-عندك اقتراح أو مشكلة؟ افتح [Issue](../../issues).
+عندك اقتراح أو مشكلة؟ افتح [Issue](https://github.com/abuuoof/turjuman/issues).
 
 </div>
